@@ -238,6 +238,7 @@
 
 @media screen and (max-width: 800px){
     #dashboard{
+        overflow: hidden;
         .header{
             header{
                 
@@ -261,6 +262,9 @@
                 > p{
                     text-align: center;
                 }
+            }
+            > img{
+                /* width: 350px; */
             }
         }
         > section{

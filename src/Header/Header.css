@@ -224,6 +224,9 @@
                     text-align: center;
                 }
             }
+            > img{
+                width: 300px;
+            }
         }
         > section{
             flex-direction: column;
